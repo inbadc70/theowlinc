@@ -1,0 +1,17 @@
+.button {
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  padding: 10px 30px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-size: 16px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+.button1 {background-color: #009846;} /* Green */
+.button2 {background-color: #008CBA;} /* Blue */
+
+
