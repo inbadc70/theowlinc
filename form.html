@@ -5,42 +5,42 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Registration - The OWL Inc.</title>
+  <title>Appointment - The Owl</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
   <!-- Favicons -->
-  <link href="favicon.png" rel="icon">
-  <link href="favicon.png" rel="apple-touch-icon">
+  <link href="form/assets/img/favicon.png" rel="icon">
+  <link href="form/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="form/assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="form/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="form/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="form/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="form/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="form/assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="form/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   
   <!-- Form control-->
   <!-- Icons font CSS-->
-    <link href="form/vendor/mdi-font/css/material-design-iconic-font.min.css" rel="stylesheet" media="all">
-    <link href="form/vendor/font-awesome-4.7/css/font-awesome.min.css" rel="stylesheet" media="all">
+    <link href="form/form/vendor/mdi-font/css/material-design-iconic-font.min.css" rel="stylesheet" media="all">
+    <link href="form/form/vendor/font-awesome-4.7/css/font-awesome.min.css" rel="stylesheet" media="all">
     <!-- Font special for pages-->
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
 
     <!-- Vendor CSS-->
-    <link href="form/vendor/select2/select2.min.css" rel="stylesheet" media="all">
-    <link href="form/vendor/datepicker/daterangepicker.css" rel="stylesheet" media="all">
+    <link href="form/form/vendor/select2/select2.min.css" rel="stylesheet" media="all">
+    <link href="form/form/vendor/datepicker/daterangepicker.css" rel="stylesheet" media="all">
 
     <!-- Main CSS-->
-    <link href="form/css/main.css" rel="stylesheet" media="all">
+    <link href="form/form/css/main.css" rel="stylesheet" media="all">
 
   <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="form/assets/css/style.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Gp - v4.8.1
@@ -62,34 +62,34 @@
         <div class="wrapper wrapper--w680">
             <div class="card card-4">
                 <div class="card-body">
-				<img src="assets/img/logo.png" alt="The Owl"></br></br>
-                    <h2 class="title">Registration Form</h2>
-                    <form action="mail.php" method="POST">
+				<img src="images/logo.png" alt="The Owl">
+                    <h2 class="title">Appointment Form</h2>
+                    <form id="contact-form">
                         <div class="row row-space">
                             <div class="col-2">
                                 <div class="input-group">
                                     <label class="label">Name *</label>
-                                    <input class="input--style-4" type="text" name="first_name" required>
+                                    <input class="input--style-4" type="text" name="name" required>
                                 </div>
                             </div>
                             <div class="col-2">
                                 <div class="input-group">
-                                    <label class="label">last name</label>
-                                    <input class="input--style-4" type="text" name="last_name">
+                                    <label class="label">company name *</label>
+                                    <input class="input--style-4" type="text" name="company" required>
                                 </div>
                             </div>
                         </div>
                         <div class="row row-space">
                             <div class="col-2">
                                 <div class="input-group">
-                                    <label class="label">Age</label>
-                                    <input class="input--style-4" type="text" name="birthday">
+                                    <label class="label">Address Line *</label>
+                                    <input class="input--style-4" type="text" name="address" required>
                                 </div>
                             </div>
                             <div class="col-2">
                                 <div class="input-group">
-                                    <label class="label">Profession</label>
-                                    <input class="input--style-4" type="text" name="profession">
+                                    <label class="label"> Date and Time *</label>
+                                    <input class="input--style-4" type="text" name="date" placeholder="Date / Time" required>
                                 </div>
                             </div>
                         </div>
@@ -97,7 +97,7 @@
                             <div class="col-2">
                                 <div class="input-group">
                                     <label class="label">Email *</label>
-                                    <input class="input--style-4" type="email" name="emailaddress" required>
+                                    <input class="input--style-4" type="email" name="email" required>
                                 </div>
                             </div>
                             <div class="col-2">
@@ -119,7 +119,66 @@
                         <div class="p-t-15">
                             <button class="btn btn--radius-2 btn--blue" type="submit">Submit</button>
                         </div>
-                    </form>	
+                    </form>
+
+
+ <script>
+    const form = document.getElementById('contact-form');
+    const statusEl = document.getElementById('form-status');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+
+        const data = {
+            name: form.name.value,
+            company: form.company.value,
+            address: form.address.value,
+            date: form.date.value,
+            email: form.email.value,
+            phone: form.phone.value,
+            
+        };
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+        statusEl.style.display = 'none';
+
+        try {
+            const res = await fetch('/api/send-mail', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data),
+            });
+
+            const result = await res.json();
+
+            if (res.ok && result.success) {
+                statusEl.textContent = 'Thanks! Your message has been sent.';
+                statusEl.style.color = 'green';
+                form.reset();
+            } else {
+                throw new Error(result.error || 'Something went wrong');
+            }
+        } catch (err) {
+            statusEl.textContent = 'Failed to send message. Please try again.';
+            statusEl.style.color = 'red';
+        } finally {
+            statusEl.style.display = 'block';
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Send Message';
+        }
+    });
+</script>
+
+
+					
+					<br>
+					
+					
+					
+					
+					
                 </div>
             </div>
         </div>
