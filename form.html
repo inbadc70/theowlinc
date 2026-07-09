@@ -64,7 +64,7 @@
                 <div class="card-body">
 				<img src="images/logo.png" alt="The Owl">
                     <h2 class="title">Appointment Form</h2>
-                    <form id="contact-form">
+                    <form action="form/mail.php" method="POST">
                         <div class="row row-space">
                             <div class="col-2">
                                 <div class="input-group">
@@ -120,58 +120,6 @@
                             <button class="btn btn--radius-2 btn--blue" type="submit">Submit</button>
                         </div>
                     </form>
-
-
- <script>
-    const form = document.getElementById('contact-form');
-    const statusEl = document.getElementById('form-status');
-    const submitBtn = document.getElementById('submit-btn');
-
-    form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-
-        const data = {
-            name: form.name.value,
-            company: form.company.value,
-            address: form.address.value,
-            date: form.date.value,
-            email: form.email.value,
-            phone: form.phone.value,
-            
-        };
-
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-        statusEl.style.display = 'none';
-
-        try {
-            const res = await fetch('/api/send-mail', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(data),
-            });
-
-            const result = await res.json();
-
-            if (res.ok && result.success) {
-                statusEl.textContent = 'Thanks! Your message has been sent.';
-                statusEl.style.color = 'green';
-                form.reset();
-            } else {
-                throw new Error(result.error || 'Something went wrong');
-            }
-        } catch (err) {
-            statusEl.textContent = 'Failed to send message. Please try again.';
-            statusEl.style.color = 'red';
-        } finally {
-            statusEl.style.display = 'block';
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Send Message';
-        }
-    });
-</script>
-
-
 					
 					<br>
 					
