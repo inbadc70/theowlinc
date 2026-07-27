@@ -2613,3 +2613,36 @@ footer .social-links li:first-child {
 	position: relative;
 	right: -5px;
 }
+/* WhatsApp */
+
+.whatsapp{
+
+position:fixed;
+
+left:25px;
+
+bottom:25px;
+
+width:60px;
+
+height:60px;
+
+background:#25D366;
+
+color:#fff;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+z-index:999;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+}
